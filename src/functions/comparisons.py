@@ -42,6 +42,7 @@ def are_all_equal(values):
         if item != first:
             return False
 
+
     return True
 
 
