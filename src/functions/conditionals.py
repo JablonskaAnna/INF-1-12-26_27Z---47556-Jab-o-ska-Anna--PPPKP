@@ -107,4 +107,14 @@ def http_status(code):
     # Use match/case: 200 -> "OK", 404 -> "Not Found", 500 | 502 | 503 -> "Server Error",
     # any other code from 400 to 499 -> "Client Error" (a case with a guard: case c if ...),
     # anything else -> "Unknown" (the wildcard case _).
-    pass
+    match code:
+        case 200:
+            return "OK"
+        case 404:
+            return "Not Found"
+        case 500 | 502 | 503:
+            return "Server Error"
+        case c if 400 <= c <= 499:
+            return "Client Error"
+        case _:
+            return "Unknown"
