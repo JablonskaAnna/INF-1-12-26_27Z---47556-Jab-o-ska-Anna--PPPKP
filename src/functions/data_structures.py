@@ -112,12 +112,6 @@ def sort_and_reverse(values):
     sort_result = values.sort()
     reverse_result = values.reverse()
     return (sort_result, reverse_result)
-    
-    
-    
-    values.sort()
-    values.reverse()
-    return
 
 
 def edit_slices(values):
