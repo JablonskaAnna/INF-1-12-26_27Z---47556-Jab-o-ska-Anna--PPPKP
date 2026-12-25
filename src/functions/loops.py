@@ -103,7 +103,6 @@ def add_pairwise(first, second):
     # Return the sums of elements at the same position (use zip). zip stops at the shorter sequence.
     return [a + b for a, b in zip(first, second)]
 
-
 def keys_above(scores, threshold):
     # Return the keys whose value is greater than threshold, in dict order (loop over scores.items()).
     result = []
